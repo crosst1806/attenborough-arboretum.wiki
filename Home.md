@@ -1,6 +1,6 @@
-* Welcome to the attenborough-arboretum wiki!
-* This is the second line
-* This is the third line.
+# Welcome to the attenborough-arboretum wiki!
+This is the second line
+This is the third line.
 
 ***
 
