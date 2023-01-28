@@ -7,7 +7,7 @@ Here is how to get started. For alternative methods go [here]().
 
 ## Contribute
 
-For contributions see the Contributing guide.
+For contributions see the [[Contributing]] guide.
 
 ## Alternative methods
 
