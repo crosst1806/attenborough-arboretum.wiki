@@ -3,7 +3,7 @@ This is the installation page of github-essentials
 
 ## Getting Started
 
-Here is how to get started. For alternative methods go [[here|Installation#alterantive-methods]].
+Here is how to get started. For alternative methods go [[here|Installation#alternative-methods]].
 
 ## Contribute
 
