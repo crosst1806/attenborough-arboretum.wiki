@@ -1,5 +1,5 @@
 I am a sidebar!
 
 * [[Installation]]  
-*    [[Installation|Contribute]]
+*    [[Installation|Contributing]]
 * [link to repository](https://github.com/crosst1806/attenborough-arboretum/).
